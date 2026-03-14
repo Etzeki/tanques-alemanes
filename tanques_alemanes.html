@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enciclopedia de Tanques Alemanes (1933‑1945)</title>
+<style>
+body { margin:0; font-family: Arial, sans-serif; background-color: #f4f4f4; }
+header { background-color: #222; color: #fff; padding: 20px; text-align:center; }
+header h1 { margin:0; }
+.container { display: flex; }
+nav { width: 220px; background-color: #333; color: #fff; height: 100vh; position: fixed; overflow-y: auto; padding-top:10px; }
+nav h2 { text-align: center; padding: 10px 0; margin: 0; background-color: #444; }
+nav input { width: 90%; margin: 10px auto; display:block; padding:5px; border-radius:5px; border:none; }
+nav ul { list-style:none; padding:0; margin:0; }
+nav li { padding:10px 15px; border-bottom:1px solid #444; }
+nav li a { color:#fff; text-decoration:none; display:block; }
+nav li a:hover { background-color: #555; }
+main { margin-left:220px; padding:20px; max-width:900px; }
+section.tank { background-color:#fff; border-radius:10px; padding:20px; margin-bottom:20px; box-shadow:0 0 10px rgba(0,0,0,0.1);}
+section.tank img { max-width:100%; border-radius:8px; }
+h2.tank-title { color:#333; }
+table { width:100%; border-collapse:collapse; margin-top:10px;}
+table, th, td { border:1px solid #aaa;}
+th, td { padding:8px; text-align:left;}
+th { background-color:#eee;}
+footer { text-align:center; padding:20px; color:#555;}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Enciclopedia de Tanques Alemanes (1933‑1945)</h1>
+<p>Producción, historia y especificaciones de los principales carros de combate del Tercer Reich</p>
+</header>
+
+<div class="container">
+<nav>
+<h2>Índice</h2>
+<input type="text" id="search" placeholder="Buscar tanque..." onkeyup="filterList()">
+<ul id="tankList">
+    <li><a href="#panzer1">Panzer I</a></li>
+    <li><a href="#panzer2">Panzer II</a></li>
+    <li><a href="#panzer3">Panzer III</a></li>
+    <li><a href="#panzer4">Panzer IV</a></li>
+    <li><a href="#panther">Panther</a></li>
+    <li><a href="#tiger1">Tiger I</a></li>
+    <li><a href="#tiger2">Tiger II</a></li>
+    <li><a href="#maus">Maus</a></li>
+    <li><a href="#e100">E‑100</a></li>
+</ul>
+</nav>
+
+<main>
+<!-- Panzer I -->
+<section class="tank" id="panzer1">
+<h2 class="tank-title">Panzerkampfwagen I (Panzer I)</h2>
+<img src="panzer1.jpg" alt="Panzer I">
+<p>Tanque ligero de entrenamiento que más tarde participó en combate hasta 1943.</p>
+<table>
+<tr><th>Tipo</th><td>Tanque ligero</td></tr>
+<tr><th>Tripulación</th><td>2</td></tr>
+<tr><th>Armamento</th><td>2× MG13 7.92 mm</td></tr>
+<tr><th>Blindaje</th><td>7–13 mm</td></tr>
+<tr><th>Producción</th><td>1934–1937</td></tr>
+<tr><th>Unidades producidas</th><td>1.867</td></tr>
+</table>
+</section>
+
+<!-- Panzer II -->
+<section class="tank" id="panzer2">
+<h2 class="tank-title">Panzerkampfwagen II (Panzer II)</h2>
+<img src="panzer2.jpg" alt="Panzer II">
+<p>Tanque ligero con cañón de 20 mm, usado en Polonia, Francia y Norte de África.</p>
+<table>
+<tr><th>Tipo</th><td>Tanque ligero</td></tr>
+<tr><th>Tripulación</th><td>3</td></tr>
+<tr><th>Armamento</th><td>Cañón 20 mm + MG34</td></tr>
+<tr><th>Blindaje</th><td>5–30 mm</td></tr>
+<tr><th>Producción</th><td>1935–1943</td></tr>
+<tr><th>Unidades producidas</th><td>1.856</td></tr>
+</table>
+</section>
+
+<!-- Panzer III -->
+<section class="tank" id="panzer3">
+<h2 class="tank-title">Panzerkampfwagen III (Panzer III)</h2>
+<img src="panzer3.jpg" alt="Panzer III">
+<p>Tanque medio usado ampliamente hasta 1943.</p>
+<table>
+<tr><th>Tipo</th><td>Tanque mediano</td></tr>
+<tr><th>Tripulación</th><td>5</td></tr>
+<tr><th>Armamento</th><td>37‑50 mm + 2× MG34</td></tr>
+<tr><th>Blindaje</th><td>5‑70 mm</td></tr>
+<tr><th>Producción</th><td>1936‑1943</td></tr>
+<tr><th>Unidades producidas</th><td>5.774</td></tr>
+</table>
+</section>
+
+<!-- Panzer IV -->
+<section class="tank" id="panzer4">
+<h2 class="tank-title">Panzerkampfwagen IV (Panzer IV)</h2>
+<img src="panzer4.jpg" alt="Panzer IV">
+<p>El tanque medio más producido y usado por Alemania durante toda la guerra.</p>
+<table>
+<tr><th>Tipo</th><td>Tanque medio</td></tr>
+<tr><th>Tripulación</th><td>5</td></tr>
+<tr><th>Armamento</th><td>75 mm KwK</td></tr>
+<tr><th>Blindaje</th><td>30‑80 mm</td></tr>
+<tr><th>Producción</th><td>1937‑1945</td></tr>
+<tr><th>Unidades producidas</th><td>8.500</td></tr>
+</table>
+</section>
+
+<!-- Panther -->
+<section class="tank" id="panther">
+<h2 class="tank-title">Panther</h2>
+<img src="panther.jpg" alt="Panther">
+<p>Tanque medio avanzado introducido en 1943, famoso por su blindaje inclinado.</p>
+<table>
+<tr><th>Tipo</th><td>Tanque mediano</td></tr>
+<tr><th>Armamento</th><td>75 mm KwK 42</td></tr>
+<tr><th>Blindaje</th><td>80‑100 mm</td></tr>
+<tr><th>Producción</th><td>1943‑1945</td></tr>
+<tr><th>Unidades producidas</th><td>6.000</td></tr>
+</table>
+</section>
+
+<!-- Tiger I -->
+<section class="tank" id="tiger1">
+<h2 class="tank-title">Tiger I</h2>
+<img src="tiger1.jpg" alt="Tiger I">
+<p>Tanque pesado icónico por su poderosa artillería de 88 mm.</p>
+<table>
+<tr><th>Tipo</th><td>Tanque pesado</td></tr>
+<tr><th>Tripulación</th><td>5</td></tr>
+<tr><th>Armamento</th><td>88 mm KwK 36</td></tr>
+<tr><th>Blindaje</th><td>100‑120 mm</td></tr>
+<tr><th>Producción</th><td>1942‑1944</td></tr>
+<tr><th>Unidades producidas</th><td>1.347</td></tr>
+</table>
+</section>
+
+<!-- Tiger II -->
+<section class="tank" id="tiger2">
+<h2 class="tank-title">Tiger II (King Tiger)</h2>
+<img src="tiger2.jpg" alt="Tiger II">
+<p>Tanque pesado con blindaje frontal inclinado y cañón de 88 mm largo.</p>
+<table>
+<tr><th>Tipo</th><td>Tanque pesado</td></tr>
+<tr><th>Armamento</th><td>88 mm KwK 43</td></tr>
+<tr><th>Blindaje</th><td>150‑185 mm</td></tr>
+<tr><th>Producción</th><td>1944‑1945</td></tr>
+<tr><th>Unidades producidas</th><td>489</td></tr>
+</table>
+</section>
+
+<!-- Maus -->
+<section class="tank" id="maus">
+<h2 class="tank-title">Maus</h2>
+<img src="maus.jpg" alt="Maus">
+<p>El tanque más pesado jamás construido; solo dos prototipos completados.</p>
+<table>
+<tr><th>Tipo</th><td>Prototipo tanque pesado</td></tr>
+<tr><th>Armamento</th><td>128 mm KwK</td></tr>
+<tr><th>Blindaje</th><td>hasta 220 mm</td></tr>
+<tr><th>Producción</th><td>1944 (prototipos)</td></tr>
+<tr><th>Unidades producidas</th><td>2</td></tr>
+</table>
+</section>
+
+<!-- E-100 -->
+<section class="tank" id="e100">
+<h2 class="tank-title">E‑100</h2>
+<img src="e100.jpg" alt="E-100">
+<p>Prototipo de súper pesado; nunca entró en producción activa.</p>
+<table>
+<tr><th>Tipo</th><td>Prototipo súper pesado</td></tr>
+<tr><th>Producción</th><td>Nunca produjo en serie</td></tr>
+<tr><th>Unidades producidas</th><td>1 incompleto</td></tr>
+</table>
+</section>
+
+</main>
+</div>
+
+<footer>
+<p>© 2026 – Enciclopedia de Tanques Alemanes 1933‑1945</p>
+</footer>
+
+<script>
+function filterList() {
+    const input = document.getElementById('search').value.toLowerCase();
+    const ul = document.getElementById('tankList');
+    const li = ul.getElementsByTagName('li');
+    for (let i = 0; i < li.length; i++) {
+        const a = li[i].getElementsByTagName('a')[0];
+        const text = a.textContent.toLowerCase();
+        if (text.includes(input)) {
+            li[i].style.display = "";
+        } else {
+            li[i].style.display = "none";
+        }
+    }
+}
+</script>
+
+</body>
+</html>
